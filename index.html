@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Urban Express | Praticidade e Confiança</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: #0b0b0b;
+  color: #fff;
+}
+
+/* ===== HERO ===== */
+.hero {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+}
+
+.hero-img {
+  background:
+    linear-gradient(rgba(0,0,0,0.25), rgba(0,0,0,0.9)),
+    url("entregador.jpg") center/cover no-repeat;
+  padding: 50px;
+  display: flex;
+  align-items: flex-end;
+}
+
+.hero-img h2 {
+  font-size: 34px;
+  max-width: 420px;
+}
+
+.hero-content {
+  padding: 60px 50px;
+  background: #0f0f0f;
+}
+
+/* LOGO NA HERO */
+.logo-img img {
+  max-width: 260px;
+  height: auto;
+  margin-bottom: 12px;
+}
+
+.slogan {
+  font-size: 14px;
+  letter-spacing: 2px;
+  opacity: 0.85;
+  margin-bottom: 30px;
+}
+
+/* DESCRIÇÃO EMPRESA */
+.descricao {
+  font-size: 17px;
+  line-height: 1.7;
+  margin-bottom: 35px;
+  max-width: 520px;
+}
+
+/* ===== SERVIÇOS ===== */
+.section {
+  padding: 60px 50px;
+  background: #0b0b0b;
+}
+
+.section h3 {
+  font-size: 28px;
+  margin-bottom: 25px;
+}
+
+.servicos {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.servicos div {
+  background: rgba(255,255,255,0.06);
+  padding: 18px;
+  border-radius: 12px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* ===== DIFERENCIAIS ===== */
+.diferenciais {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-top: 30px;
+}
+
+.diferenciais div {
+  background: rgba(255,255,255,0.08);
+  padding: 16px;
+  border-radius: 10px;
+  font-size: 14px;
+  text-align: center;
+}
+
+/* ===== FORMULÁRIO ===== */
+.form-section {
+  padding: 60px 20px;
+  background: #0f0f0f;
+  display: flex;
+  justify-content: center;
+}
+
+.form-box {
+  width: 100%;
+  max-width: 520px;
+  background: rgba(0,0,0,0.7);
+  padding: 30px;
+  border-radius: 16px;
+}
+
+.form-box h4 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+form input,
+form select {
+  width: 100%;
+  padding: 13px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border: none;
+  font-size: 15px;
+}
+
+form button {
+  width: 100%;
+  padding: 18px;
+  background: linear-gradient(135deg, #25d366, #1ebe5b);
+  color: #000;
+  font-size: 18px;
+  font-weight: bold;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+/* RODAPÉ */
+footer {
+  text-align: center;
+  padding: 20px;
+  font-size: 13px;
+  opacity: 0.7;
+}
+
+/* RESPONSIVO */
+@media (max-width: 900px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-img {
+    min-height: 300px;
+    align-items: center;
+  }
+
+  .servicos {
+    grid-template-columns: 1fr;
+  }
+
+  .diferenciais {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .logo-img img {
+    max-width: 220px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-img">
+    <h2>Logística urbana inteligente, rápida e confiável</h2>
+  </div>
+
+  <div class="hero-content">
+
+    <!-- LOGO NA POSIÇÃO CERTA -->
+    <div class="logo-img">
+      <img src="logo.png" alt="Urban Express">
+    </div>
+    <div class="slogan">PRATICIDADE E CONFIANÇA</div>
+
+    <div class="descricao">
+      A Urban Express é especializada em entregas expressas e agendadas de moto,
+      atendendo empresas e pessoas físicas com soluções logísticas eficientes,
+      seguras e sob medida.<br><br>
+
+      Atuamos em todo o estado do Rio de Janeiro, com disponibilidade para
+      viagens interestaduais e integração com transportadoras nacionais e internacionais.
+    </div>
+  </div>
+</section>
+
+<!-- SERVIÇOS -->
+<section class="section">
+  <h3>Nossos serviços</h3>
+
+  <div class="servicos">
+    <div>📦 Entregas expressas e agendadas</div>
+    <div>📑 Serviços tipo correios e documentos</div>
+    <div>✍️ Coleta de assinaturas e comprovantes</div>
+    <div>🧪 Coleta de exames e materiais sensíveis</div>
+    <div>💼 Transporte de material de valor agregado</div>
+    <div>🏪 Atendimento para comércios e empresas</div>
+    <div>🏠 Entregas particulares</div>
+    <div>🍔 Delivery e entregas sob demanda</div>
+    <div>🎁 Entrega de brindes e materiais promocionais</div>
+    <div>🌎 Envio para transportadoras internacionais</div>
+    <div>📆 Coletas previamente agendadas</div>
+    <div>📸 Comprovante de entrega (quando solicitado)</div>
+  </div>
+
+  <div class="diferenciais">
+    <div>Motos com baú</div>
+    <div>Profissionais qualificados</div>
+    <div>Atendimento rápido</div>
+    <div>Foco em segurança</div>
+  </div>
+</section>
+
+<!-- FORMULÁRIO -->
+<section class="form-section">
+  <div class="form-box">
+    <h4>Solicite sua entrega</h4>
+
+    <form onsubmit="enviarWhats(event)">
+      <input id="nome" type="text" placeholder="Seu nome" required>
+
+      <select id="cliente" required>
+        <option value="">Tipo de cliente</option>
+        <option>Pessoa Física</option>
+        <option>Pessoa Jurídica</option>
+      </select>
+
+      <select id="item" required>
+        <option value="">O que será enviado?</option>
+        <option>Documentos</option>
+        <option>Exames / materiais sensíveis</option>
+        <option>Mercadorias</option>
+        <option>Brindes</option>
+        <option>Outro</option>
+      </select>
+
+      <input id="origem" type="text" placeholder="Local de coleta" required>
+      <input id="destino" type="text" placeholder="Local de entrega" required>
+
+      <select id="tipo" required>
+        <option value="">Tipo de entrega</option>
+        <option>Expressa</option>
+        <option>Agendada</option>
+      </select>
+
+      <button type="submit">CHAMAR NO WHATSAPP</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  Urban Express © 2026 • Logística urbana inteligente
+</footer>
+
+<script>
+function enviarWhats(e) {
+  e.preventDefault();
+
+  const telefone = "5521976447984"; // TROQUE PELO SEU NÚMERO
+
+  const mensagem =
+`Olá, gostaria de solicitar uma entrega:
+
+Nome: ${nome.value}
+Cliente: ${cliente.value}
+Item: ${item.value}
+Origem: ${origem.value}
+Destino: ${destino.value}
+Tipo: ${tipo.value}`;
+
+  window.location.href =
+    "https://wa.me/" + telefone + "?text=" + encodeURIComponent(mensagem);
+}
+</script>
+
+</body>
+</html>
